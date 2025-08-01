@@ -1,0 +1,17 @@
+# Node modules (if using any npm packages)
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+
+# macOS system files
+.DS_Store
+
+# VS Code settings (optional)
+.vscode/
+
+# OS-generated files
+Thumbs.db
